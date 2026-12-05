@@ -89,3 +89,9 @@ npm install --save-dev @testing-library/react @testing-library/jest-dom
 npm install --save react-scripts
 ```
 ......
+
+## useActionStateの練習
+以下を演習する
+https://dev.classmethod.jp/articles/react-19-understanding-use-action-state/
+
+公式: https://ja.react.dev/reference/react/useActionState
